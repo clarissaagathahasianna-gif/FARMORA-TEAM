@@ -1,0 +1,134 @@
+.footer {
+    position: relative;
+    color: #1c3b2e;
+    font-family: 'Proza Libre', sans-serif;
+    background: url('assets/footer_bg.png') no-repeat center top;
+    background-size: cover;
+    margin-top: 2rem;
+    overflow: hidden;
+}
+
+.footer-overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(255,255,255,0.15);
+    z-index: 0;
+}
+
+.footer-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 80px 60px 40px;
+}
+
+.footer-left {
+    flex: 1;
+    min-width: 250px;
+    text-align: left;
+}
+
+.footer-logo {
+    height: 60px;
+    margin-bottom: 12px;
+}
+
+.footer-desc {
+    font-size: 14px;
+    line-height: 1.6;
+    font-weight: 600;
+    color: #236b1e;
+    max-width: 480px;
+    text-align: justify;
+}
+
+.footer-right {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    font-size: 14px;
+    color: #236b1e;
+}
+
+.footer-section h3 {
+    font-weight: 800;
+    margin-bottom: 10px;
+    color: #0f3d0f;
+    font-size: 18px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0; margin: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 6px;
+    transition: color 0.3s ease;
+}
+
+.footer-section ul li a {
+    color: #236b1e;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.footer-section ul li a:hover {
+    color: #4b8b4b;
+}
+
+.footer-section p {
+    font-size: 13px;
+    color: #236b1e;
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.social-icons img {
+    width: 28px; height: 28px;
+    transition: transform 0.3s ease;
+}
+
+.social-icons img:hover {
+    transform: scale(1.2);
+}
+
+.footer-bottom {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 12px 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: #236b1e;
+    background: rgba(255,255,255,0.2);
+    border-top: 1px solid rgba(207,229,207,0.5);
+}
+
+/* Responsif */
+@media (max-width: 900px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        padding: 60px 20px 30px;
+        gap: 30px;
+    }
+
+    .footer-left {
+        text-align: center;
+    }
+
+    .footer-right {
+        justify-content: center;
+        gap: 30px;
+    }
+}
